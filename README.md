@@ -2,11 +2,11 @@
 
 Windows PC와 클라우드 드라이브에 흩어진 파일을 이름과 본문으로 찾습니다.
 
-**[최신 배포판에서 moachatda.exe 받기](https://github.com/teaju00/moachatda-releases/releases/latest/download/moachatda.exe)** · [버전별 변경 내역](https://github.com/teaju00/moachatda-releases/releases)
+**[최신 배포판에서 moaseek.exe 받기](https://github.com/teaju00/moaseek-releases/releases/latest/download/moaseek.exe)** · [버전별 변경 내역](https://github.com/teaju00/moaseek-releases/releases)
 
 ## 설치와 첫 실행
 
-1. Windows 64비트 PC에서 위 링크로 `moachatda.exe`를 받으세요. 별도 설치 과정은 없습니다. 함께 올라온 `.minisig`는 앱이 업데이트할 때 쓰는 서명 파일입니다.
+1. Windows 64비트 PC에서 위 링크로 `moaseek.exe`를 받으세요. 별도 설치 과정은 없습니다. 함께 올라온 `.minisig`는 앱이 업데이트할 때 쓰는 서명 파일입니다.
 2. 내 문서 아래에 **모아찾기** 폴더를 만들고 실행 파일을 옮기세요. 업데이트할 때 파일을 바꿀 수 있도록 본인이 쓰기 가능한 폴더를 고르세요.
 3. 실행 파일을 두 번 클릭하세요. Windows가 권한을 요청하면 실행 파일의 출처와 경로를 확인하세요. 학교나 기관에서 실행을 제한했다면 담당자에게 문의하세요.
 
@@ -37,4 +37,9 @@ Windows PC와 클라우드 드라이브에 흩어진 파일을 이름과 본문�
 
 1. **설정 → 창·시작** 맨 아래에서 **모아찾기 완전 제거…**를 누르세요. 자동 시작을 등록했다면 관리자 권한이 필요합니다.
 2. 지울 항목을 확인하고 **완전 제거하고 끝내기**를 누르세요. 자동 시작 작업, 바탕화면 바로가기, 설정, 색인, 학습 기록이 삭제됩니다. 검색 대상인 원본 문서는 그대로 남습니다.
-3. 앱이 끝나면 `moachatda.exe`를 직접 지우세요.
+3. 앱이 끝나면 `moaseek.exe`를 직접 지우세요. 1.0.0이나 그 이전 버전부터 쓰셨다면 파일 이름이 `moachatda.exe`입니다.
+
+## 저작권과 라이선스
+
+- 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+- 모아찾기에 든 오픈소스 소프트웨어의 이름과 라이선스는 **설정 → 업데이트 → 오픈소스 라이선스 보기**에 있습니다.
